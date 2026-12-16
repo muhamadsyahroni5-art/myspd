@@ -40,8 +40,8 @@ export const LoginForm: React.FC<LoginFormProps> = ({
   const [mode, setMode] = useState<'login' | 'register'>('login');
 
   // Login states
-  const [username, setUsername] = useState('admin');
-  const [password, setPassword] = useState('admin123');
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
   const [pendingNotice, setPendingNotice] = useState('');

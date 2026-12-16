@@ -50,8 +50,8 @@ export const PelaksanaMobilePortal: React.FC<PelaksanaMobilePortalProps> = ({
   onExitMobileMode,
 }) => {
   // Login state
-  const [username, setUsername] = useState('198505122011011005');
-  const [password, setPassword] = useState('admin123');
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
   const [loginError, setLoginError] = useState('');
 
   // List & filter state
@@ -93,17 +93,6 @@ export const PelaksanaMobilePortal: React.FC<PelaksanaMobilePortalProps> = ({
         presenceError instanceof Error
           ? presenceError.message
           : 'Login belum dapat diproses oleh server database.'
-      );
-    }
-  };
-
-  const handleQuickDemoPelaksana = async () => {
-    try {
-      const profile = await startUserPresence('198505122011011005', 'admin123');
-      onLogin(profile);
-    } catch (presenceError) {
-      setLoginError(
-        presenceError instanceof Error ? presenceError.message : 'Login demo gagal diproses server.'
       );
     }
   };
@@ -317,15 +306,6 @@ export const PelaksanaMobilePortal: React.FC<PelaksanaMobilePortalProps> = ({
             </form>
 
             <div className="pt-4 border-t border-slate-100 space-y-2.5">
-              <button
-                type="button"
-                onClick={handleQuickDemoPelaksana}
-                className="w-full py-2.5 px-4 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-800 flex items-center justify-between transition-colors"
-              >
-                <span>Demo Cepat: Ahmad Fauzi (Pelaksana)</span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#006837]" />
-              </button>
-
               <PWAInstallButton variant="card" label="Pasang Aplikasi di HP Android" />
 
               <button
