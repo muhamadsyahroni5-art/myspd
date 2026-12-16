@@ -1,0 +1,6 @@
+{
+  "name": "SIM-SPD Kemenag Kab. Lebak (PMK No. 119/2023)",
+  "description": "Sistem Informasi Manajemen Perjalanan Dinas (SPD) ASN Kementerian Agama Kabupaten Lebak berbasis PMK No. 119 Tahun 2023 lengkap dengan cetak SPD Lembar 1 & 2, LPJ Keuangan, dan Rekapitulasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

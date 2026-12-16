@@ -1,0 +1,13 @@
+# My SPD — proteksi folder backend.
+# Hanya app_state.php yang boleh diakses langsung dari browser.
+# Catatan: butuh Apache 2.4 (Require all denied).
+
+# Jangan pernah serve file SQL/SQLite/log/backup secara langsung.
+<FilesMatch "\.(sql|sqlite|sqlite3|db|log|ini|bak|old|md|json|lock)$">
+  Require all denied
+</FilesMatch>
+
+# File yang hanya boleh dipakai sebagai include internal.
+<FilesMatch "^(app_state_schema|app_state_store)\.php$">
+  Require all denied
+</FilesMatch>

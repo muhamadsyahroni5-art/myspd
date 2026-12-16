@@ -1,0 +1,11 @@
+import React from 'react';
+import { VerifikasiBiayaManager } from './VerifikasiBiayaManager';
+
+type AuthorityManagerProps = Omit<
+  React.ComponentProps<typeof VerifikasiBiayaManager>,
+  'authorityMode'
+>;
+
+export const VerifikasiPpkManager: React.FC<AuthorityManagerProps> = (props) => {
+  return <VerifikasiBiayaManager {...props} authorityMode="ppk" />;
+};
